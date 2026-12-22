@@ -1,0 +1,237 @@
+{
+  "experiment_id": "srp_v1_42cae733",
+  "model": "qwen3-8b",
+  "generated_at": "2026-09-18T10:53:59+08:00",
+  "analysis_seed": 20260918,
+  "bootstrap_reps": 5000,
+  "aggregation": "domain-macro (equal weight per sequence, equal weight per domain); NOT comparable to micro-averaged numbers elsewhere in the paper",
+  "cohort": {
+    "planned_sequences": 531,
+    "complete_sequences": 530,
+    "incomplete_sequences": [
+      "343"
+    ],
+    "by_domain_complete": {
+      "math": 186,
+      "code": 148,
+      "database": 196
+    }
+  },
+  "calls": {
+    "planned": 9558,
+    "completed_records": 9557
+  },
+  "accuracy_by_turn_macro": {
+    "A": {
+      "6": 49.87,
+      "7": 41.41,
+      "8": 39.14,
+      "9": 38.44,
+      "10": 33.74,
+      "11": 32.81
+    },
+    "B": {
+      "6": 70.82,
+      "7": 53.43,
+      "8": 41.45,
+      "9": 38.28,
+      "10": 35.85,
+      "11": 34.39
+    },
+    "C": {
+      "6": 72.6,
+      "7": 72.03,
+      "8": 71.09,
+      "9": 73.5,
+      "10": 68.87,
+      "11": 70.96
+    }
+  },
+  "accuracy_by_turn_macro_ci95": {
+    "A": {
+      "6": [
+        45.821,
+        53.865
+      ],
+      "7": [
+        37.346,
+        45.582
+      ],
+      "8": [
+        35.122,
+        43.215
+      ],
+      "9": [
+        34.309,
+        42.568
+      ],
+      "10": [
+        29.827,
+        37.77
+      ],
+      "11": [
+        28.931,
+        36.713
+      ]
+    },
+    "B": {
+      "6": [
+        66.838,
+        74.643
+      ],
+      "7": [
+        49.315,
+        57.523
+      ],
+      "8": [
+        37.384,
+        45.574
+      ],
+      "9": [
+        34.129,
+        42.421
+      ],
+      "10": [
+        31.804,
+        39.861
+      ],
+      "11": [
+        30.453,
+        38.313
+      ]
+    },
+    "C": {
+      "6": [
+        68.797,
+        76.385
+      ],
+      "7": [
+        68.236,
+        75.778
+      ],
+      "8": [
+        67.294,
+        74.905
+      ],
+      "9": [
+        69.72,
+        77.199
+      ],
+      "10": [
+        64.771,
+        72.787
+      ],
+      "11": [
+        66.995,
+        74.542
+      ]
+    }
+  },
+  "per_turn_B_minus_A_macro_descriptive": {
+    "6": 20.95,
+    "7": 12.02,
+    "8": 2.31,
+    "9": -0.16,
+    "10": 2.11,
+    "11": 1.58
+  },
+  "endpoints": {
+    "primary_future_gain_B_minus_A_t7_11": {
+      "point_macro": 3.572,
+      "ci95_macro": [
+        0.973,
+        6.108
+      ],
+      "per_domain_point": {
+        "math": -0.86,
+        "code": 3.108,
+        "database": 8.469
+      },
+      "per_domain_ci95": {
+        "math": [
+          -5.269,
+          3.441
+        ],
+        "code": [
+          -2.162,
+          8.378
+        ],
+        "database": [
+          5.102,
+          11.939
+        ]
+      }
+    },
+    "aux1_turn6_instant_recovery_B_minus_A": {
+      "point_macro": 20.948,
+      "ci95_macro": [
+        16.972,
+        24.869
+      ],
+      "per_domain_point": {
+        "math": 22.581,
+        "code": 6.081,
+        "database": 34.184
+      },
+      "per_domain_ci95": {
+        "math": [
+          16.667,
+          29.032
+        ],
+        "code": [
+          -1.351,
+          13.514
+        ],
+        "database": [
+          27.041,
+          41.327
+        ]
+      }
+    },
+    "aux2_repeated_vs_one_shot_C_minus_B_t7_11": {
+      "point_macro": 30.61,
+      "ci95_macro": [
+        27.698,
+        33.618
+      ],
+      "per_domain_point": {
+        "math": 35.376,
+        "code": 21.351,
+        "database": 35.102
+      },
+      "per_domain_ci95": {
+        "math": [
+          30.43,
+          40.43
+        ],
+        "code": [
+          16.622,
+          26.216
+        ],
+        "database": [
+          29.286,
+          40.816
+        ]
+      }
+    }
+  },
+  "truncation_finish_reason_length_by_branch": {
+    "A": 234,
+    "B": 270,
+    "C": 242
+  },
+  "chain_errors": [
+    {
+      "sequence_id": "343",
+      "branch": "C",
+      "turn": 11,
+      "error": "Error code: 400 - {'error': {'message': \"This model's maximum context length is 40960 tokens. However, you requested 4096 output tokens and your prompt contains at least 36865 input tokens, for a total of at least 40961 tokens. Please reduce the length of the input prompt or the number of requested output tokens. (parameter=input_tokens, value=36865)\", 'type': 'BadRequestError', 'param': 'input_tokens', 'code': 400}}"
+    }
+  ],
+  "caveats": [
+    "Single run, single trajectory per (sequence, branch); CIs are conditional on this run.",
+    "Auxiliary intervals are per-item; no multiplicity correction claimed.",
+    "One-time injection changes both the current-turn information and the subsequent answer history; the estimate is the total downstream benefit of the intervention.",
+    "Branch C is repeated state injection, not the paper's oracle condition."
+  ]
+}

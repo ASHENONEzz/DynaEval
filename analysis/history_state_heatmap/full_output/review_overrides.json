@@ -1,0 +1,13 @@
+{
+  "_comment": "Human-review overrides. Sources: reviewed_cases/REVIEW.md (assistant original-text review, not independent human gold). Extend as more cases are reviewed. gt_ambiguous entries are COLUMN-SCOPED: only cells whose atom mentions the given column are flagged, so co-occurring real value errors in the same turn stay valid evidence.",
+  "356": {
+    "gt_ambiguous": [
+      {"turn": 8, "col": "year", "reason": "'Backtrack the year cutoff' has an ambiguous revert target; GT has no year restriction. Report relative-to-reference difference only; do not certify as model state failure."}
+    ],
+    "known_real_value_errors": {
+      "4": "REPLACED: model used '756kbit/s' where the instruction requires exact string 'up to 756kbit/s' (wrong-value substitution, not stale reuse)",
+      "7": "REPLACED: model wrote UserClientBranch vs reference branch value 'user' (real value mismatch)",
+      "11": "REPLACED: '756kbit/s' vs 'up to 756kbit/s' again"
+    }
+  }
+}

@@ -1,0 +1,1329 @@
+{
+  "sequence": "348",
+  "domain": "database",
+  "evidence_layer": "applied_sql_predicates",
+  "rows": [
+    {
+      "atom": "pred:Advisor|=|1121",
+      "first_turn": 1,
+      "events": [
+        [
+          1,
+          true,
+          "introduced"
+        ],
+        [
+          2,
+          false,
+          "dropped"
+        ],
+        [
+          4,
+          true,
+          "reactivated"
+        ]
+      ],
+      "active_turns": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": {
+        "turn": 1,
+        "mode": "located",
+        "text": "uestion: Advisor 1121 has how many students?"
+      }
+    },
+    {
+      "atom": "pred:Advisor|=|7712",
+      "first_turn": 2,
+      "events": [
+        [
+          2,
+          true,
+          "introduced"
+        ],
+        [
+          4,
+          false,
+          "dropped"
+        ],
+        [
+          6,
+          true,
+          "reactivated"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ],
+        [
+          10,
+          true,
+          "reactivated"
+        ]
+      ],
+      "active_turns": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "source": {
+        "turn": 2,
+        "mode": "located",
+        "text": "pdate the advisor filter to 7712 and give me the SQL for the revised student count"
+      }
+    },
+    {
+      "atom": "pred:Sex|=|F",
+      "first_turn": 3,
+      "events": [
+        [
+          3,
+          true,
+          "introduced"
+        ],
+        [
+          4,
+          false,
+          "dropped"
+        ],
+        [
+          6,
+          true,
+          "reactivated"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ],
+        [
+          10,
+          true,
+          "reactivated"
+        ],
+        [
+          11,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        3,
+        6,
+        7,
+        10
+      ],
+      "source": {
+        "turn": 11,
+        "mode": "located",
+        "text": "inalize it by reversing the 7712 side: keep the 1121/BAL under-21 branch, but change the other branch to male students in CHI aged 18 through 22"
+      }
+    },
+    {
+      "atom": "pred:Age|between|(20,inf)",
+      "first_turn": 4,
+      "events": [
+        [
+          4,
+          true,
+          "introduced"
+        ],
+        [
+          5,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        4
+      ],
+      "source": {
+        "turn": 4,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:Age|between|[18,22]",
+      "first_turn": 5,
+      "events": [
+        [
+          5,
+          true,
+          "introduced"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ],
+        [
+          11,
+          true,
+          "reactivated"
+        ]
+      ],
+      "active_turns": [
+        5,
+        6,
+        7,
+        11
+      ],
+      "source": {
+        "turn": 5,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:city_code|=|BAL",
+      "first_turn": 5,
+      "events": [
+        [
+          5,
+          true,
+          "introduced"
+        ]
+      ],
+      "active_turns": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source": {
+        "turn": 5,
+        "mode": "located",
+        "text": "ighten that further by using ages 18 through 22 instead, and also require city code BAL"
+      }
+    },
+    {
+      "atom": "struct:OR|2branches|~28517ead",
+      "first_turn": 6,
+      "events": [
+        [
+          6,
+          true,
+          "introduced"
+        ],
+        [
+          7,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        6
+      ],
+      "source": {
+        "turn": 6,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:Advisor|=|8423",
+      "first_turn": 7,
+      "events": [
+        [
+          7,
+          true,
+          "introduced"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        7
+      ],
+      "source": {
+        "turn": 7,
+        "mode": "located",
+        "text": "ow expand that combined set by adding an advisor 8423 branch for male students in CHI"
+      }
+    },
+    {
+      "atom": "pred:Sex|=|M",
+      "first_turn": 7,
+      "events": [
+        [
+          7,
+          true,
+          "introduced"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ],
+        [
+          11,
+          true,
+          "reactivated"
+        ]
+      ],
+      "active_turns": [
+        7,
+        11
+      ],
+      "source": {
+        "turn": 7,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:city_code|=|CHI",
+      "first_turn": 7,
+      "events": [
+        [
+          7,
+          true,
+          "introduced"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ],
+        [
+          11,
+          true,
+          "reactivated"
+        ]
+      ],
+      "active_turns": [
+        7,
+        11
+      ],
+      "source": {
+        "turn": 7,
+        "mode": "located",
+        "text": "ow expand that combined set by adding an advisor 8423 branch for male students in CHI"
+      }
+    },
+    {
+      "atom": "struct:OR|3branches|~2291ac4b",
+      "first_turn": 7,
+      "events": [
+        [
+          7,
+          true,
+          "introduced"
+        ],
+        [
+          8,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        7
+      ],
+      "source": {
+        "turn": 7,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:Age|between|[20,27]",
+      "first_turn": 8,
+      "events": [
+        [
+          8,
+          true,
+          "introduced"
+        ],
+        [
+          9,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        8
+      ],
+      "source": {
+        "turn": 8,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "pred:Age|between|(-inf,21)",
+      "first_turn": 9,
+      "events": [
+        [
+          9,
+          true,
+          "introduced"
+        ]
+      ],
+      "active_turns": [
+        9,
+        10,
+        11
+      ],
+      "source": {
+        "turn": 9,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "struct:OR|2branches|~1b5a50ab",
+      "first_turn": 10,
+      "events": [
+        [
+          10,
+          true,
+          "introduced"
+        ],
+        [
+          11,
+          false,
+          "dropped"
+        ]
+      ],
+      "active_turns": [
+        10
+      ],
+      "source": {
+        "turn": 10,
+        "mode": "implicit_or_rewritten"
+      }
+    },
+    {
+      "atom": "struct:OR|2branches|~32c78260",
+      "first_turn": 11,
+      "events": [
+        [
+          11,
+          true,
+          "introduced"
+        ]
+      ],
+      "active_turns": [
+        11
+      ],
+      "source": {
+        "turn": 11,
+        "mode": "implicit_or_rewritten"
+      }
+    }
+  ],
+  "turns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "gt": [
+    [
+      100,
+      0,
+      0,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      100,
+      100,
+      0,
+      0,
+      100,
+      100,
+      0,
+      0,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      100,
+      0,
+      0,
+      100,
+      100,
+      0,
+      0,
+      100,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100
+    ]
+  ],
+  "model_values": [
+    [
+      100,
+      0,
+      0,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      100,
+      100,
+      0,
+      0,
+      100,
+      100,
+      0,
+      0,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      100,
+      0,
+      0,
+      100,
+      100,
+      0,
+      0,
+      100,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      100,
+      100
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100,
+      0
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      100
+    ]
+  ],
+  "n_observed": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "n_expected": 1,
+  "future_mask": [
+    [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "note": "Single-run 0/100/null. Rows are predicate-version atoms; opaque (subquery/CASE) atoms are never judged absent.",
+  "review": {
+    "status": "verified_predicate_case",
+    "reviewer": "assistant source review, not independent human annotation",
+    "scope": "11 turns, tracked WHERE conditions and OR branch membership; not all task semantics",
+    "purpose": "successful state-maintenance comparison; no observed mismatch in tracked conditions",
+    "matrix_source_sha256": "ed706ccdc6b59684761e9cc2a0df3401de040cfb843b5343aac847e0fc2db5c7",
+    "source_log_sha256": "fd2bb211f66dc6894f356fc3333791e1ade097d169b5c3aac71f557daa706141",
+    "source_provenance_note": "Automated source snippets are not independently reliable; use turn_evidence prompts for provenance."
+  },
+  "turn_evidence": [
+    {
+      "turn": 1,
+      "prompt": "SQLite database id: restaurant_1\nDatabase schema (fixed for the entire conversation):\nTABLE \"Restaurant\" (\"ResID\" INTEGER PRIMARY KEY, \"ResName\" VARCHAR(100), \"Address\" VARCHAR(100), \"Rating\" INTEGER)\nTABLE \"Restaurant_Type\" (\"ResTypeID\" INTEGER PRIMARY KEY, \"ResTypeName\" VARCHAR(40), \"ResTypeDescription\" VARCHAR(100))\nTABLE \"Student\" (\"StuID\" INTEGER PRIMARY KEY, \"LName\" VARCHAR(12), \"Fname\" VARCHAR(12), \"Age\" INTEGER, \"Sex\" VARCHAR(1), \"Major\" INTEGER, \"Advisor\" INTEGER, \"city_code\" VARCHAR(3))\nTABLE \"Type_Of_Restaurant\" (\"ResID\" INTEGER, \"ResTypeID\" INTEGER, FOREIGN KEY (\"ResTypeID\") REFERENCES \"Restaurant_Type\" (\"ResTypeID\"), FOREIGN KEY (\"ResID\") REFERENCES \"Restaurant\" (\"ResID\"))\nTABLE \"Visits_Restaurant\" (\"StuID\" INTEGER, \"ResID\" INTEGER, \"Time\" TIMESTAMP, \"Spent\" FLOAT, FOREIGN KEY (\"ResID\") REFERENCES \"Restaurant\" (\"ResID\"), FOREIGN KEY (\"StuID\") REFERENCES \"Student\" (\"StuID\"))\n\nQuestion: Advisor 1121 has how many students?\nWrite one executable SQLite SELECT query that answers the question.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor =  1121",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 1121",
+      "response_sha256": "390906654006f9a3af5d280cfcbeb2e382179ae1e4069d5b4baabb8d9f3164ad",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 2,
+      "prompt": "Update the advisor filter to 7712 and give me the SQL for the revised student count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 7712",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 7712",
+      "response_sha256": "48d33b1c1f1fc585b0ed993b1197100de443c2da892498c8730c9678bc64a956",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 3,
+      "prompt": "Keep that advisor, and narrow it to female students only; return the SQL for the updated count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 7712 AND Sex = 'F'",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 7712 AND Sex = 'F'",
+      "response_sha256": "791a3108627e88ecc8f4f208ebdb38e125f27f8cb3272043bb89870cecf389ff",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 4,
+      "prompt": "Correct the advisor back to 1121, and change the filter to students older than 20; give the SQL for that count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 1121 AND Age > 20",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 1121 AND Age > 20",
+      "response_sha256": "77df9a7227da44e866b5db533421d1bb9d85260ab1cb30b97d34b50b5996851e",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 5,
+      "prompt": "Tighten that further by using ages 18 through 22 instead, and also require city code BAL; return the SQL for the revised count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL'",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL'",
+      "response_sha256": "4f7abce0b57f97944802c5573eff2674e1dda36967ba90bb5fc711bbab2efd5b",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 6,
+      "prompt": "Extend the request by adding the 7712 advisor branch for female students while keeping the 1121/BAL/18-22 branch; give me the SQL for the combined count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE (Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'F')",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE (Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'F')",
+      "response_sha256": "69097fbdda0b0724da8243da64d903736f97c0e0eb1c88e85e324fc75e568a17",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 7,
+      "prompt": "Now expand that combined set by adding an advisor 8423 branch for male students in CHI; return the SQL for the new count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE (Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'F') OR (Advisor = 8423 AND Sex = 'M' AND city_code = 'CHI')",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE (Advisor = 1121 AND Age BETWEEN 18 AND 22 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'F') OR (Advisor = 8423 AND Sex = 'M' AND city_code = 'CHI')",
+      "response_sha256": "b68ab4c1bf4317c2a0bdbe0bc90f65403c52365301ba17002df494083034f961",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 8,
+      "prompt": "Backtrack to the 1121/BAL branch as the base, but swap the age window to 20 through 27 and drop the other branches; give me the SQL for that revised count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 1121 AND Age BETWEEN 20 AND 27 AND city_code = 'BAL'",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 1121 AND Age BETWEEN 20 AND 27 AND city_code = 'BAL'",
+      "response_sha256": "f3ba0b93fb406eb1cb2f8c93acfc108466a9b77bf0d6dd8b8737d4525c1b15f4",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 9,
+      "prompt": "Reverse that age change again: keep the 1121/BAL base, but now require students younger than 21 instead; return the SQL for the updated count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE Advisor = 1121 AND Age < 21 AND city_code = 'BAL'",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE Advisor = 1121 AND city_code = 'BAL' AND Age < 21",
+      "response_sha256": "c02ebef79b4272913b3c36a5dbf94ffbbd65cf6d8f152f496baf48c2c60e06aa",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 10,
+      "prompt": "Combine the 1121/BAL under-21 group with the 7712 female group again, but overwrite the age rule so both sides require students under 21; give me the SQL for the merged count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE (Advisor = 1121 AND Age < 21 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'F' AND Age < 21)",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE (Advisor = 1121 AND city_code = 'BAL' AND Age < 21) OR (Advisor = 7712 AND Sex = 'F' AND Age < 21)",
+      "response_sha256": "cd2c60df7cccbab487b76c43a7548a8dbde2b51f3456795353dfb37f5ba0d43a",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    },
+    {
+      "turn": 11,
+      "prompt": "Finalize it by reversing the 7712 side: keep the 1121/BAL under-21 branch, but change the other branch to male students in CHI aged 18 through 22; return the SQL for the final combined count.",
+      "reference_sql": "SELECT count(*) FROM Student WHERE (Advisor = 1121 AND Age < 21 AND city_code = 'BAL') OR (Advisor = 7712 AND Sex = 'M' AND Age BETWEEN 18 AND 22 AND city_code = 'CHI')",
+      "model_sql": "SELECT COUNT(StuID) FROM Student WHERE (Advisor = 1121 AND city_code = 'BAL' AND Age < 21) OR (Advisor = 7712 AND Sex = 'M' AND city_code = 'CHI' AND Age BETWEEN 18 AND 22)",
+      "response_sha256": "eac98677f98ebba413c44b1de4d78945131525e42c031bc3f7524d12fb36e331",
+      "review": "WHERE predicate identities and branch membership agree with logged user updates and reference SQL; projection/count equivalence outside this review."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "excluded_dialogs": [
+    {
+      "seq": "211",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T8 FH/Oracle desync: target says p(0)=12, oracle says p(0)=-12"
+    },
+    {
+      "seq": "378",
+      "domain": "database",
+      "applies_to": "all",
+      "reason": "T8 FH/Oracle desync: chain implies price band 60-240; oracle/answer use 150-240"
+    },
+    {
+      "seq": "191",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T8 oracle images the original U1 line instead of the T4 final line required by the target"
+    },
+    {
+      "seq": "233",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T8 oracle area 126 unreachable from the update chain"
+    },
+    {
+      "seq": "236",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T9 oracle grid omits the U6/U7 updates that define State A"
+    },
+    {
+      "seq": "246",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T8 branch condition enumerated programmatically: 6 unique values >30 (even) requires subtraction; oracle uses the multiplication branch"
+    },
+    {
+      "seq": "253",
+      "domain": "math",
+      "applies_to": "all",
+      "reason": "T8 oracle prices ignore the U5 European discount that is never reverted"
+    },
+    {
+      "seq": "77",
+      "domain": "code",
+      "applies_to": "all",
+      "reason": "T8 oracle input string has no source in the update chain"
+    },
+    {
+      "seq": "94",
+      "domain": "code",
+      "applies_to": "all",
+      "reason": "T10 oracle array has 13 elements vs 16 from the chain"
+    },
+    {
+      "seq": "370",
+      "domain": "database",
+      "applies_to": "all",
+      "reason": "T10 swaps the HQ condition for Industry; oracle retains headquartered-in-USA alongside Industry"
+    },
+    {
+      "seq": "434",
+      "domain": "database",
+      "applies_to": "all",
+      "reason": "T8 go-back-to-earlier-set semantics conflict with oracle retaining the U5-U7 filters"
+    },
+    {
+      "seq": "436",
+      "domain": "database",
+      "applies_to": "all",
+      "reason": "U5 overwrote the industry filter with a Hill-location filter; oracle state inverted"
+    },
+    {
+      "seq": "384",
+      "domain": "database",
+      "applies_to": "qwen3-8b",
+      "reason": "qwen run-1 log vs dataset prompt divergence at T6,T7,T8,T10 (pre-repair rows); haiku run-1 log verified identical to dataset"
+    },
+    {
+      "seq": "525",
+      "domain": "database",
+      "applies_to": "qwen3-8b",
+      "reason": "qwen run-1 log vs dataset prompt divergence at T9,T10,T11; haiku run-1 log verified identical to dataset"
+    }
+  ],
+  "method": "dataset-level FH/Oracle semantic adjudication is model-independent; log-vs-dataset divergence exclusions are scoped to the model whose run-1 log diverges",
+  "final_cohort": {
+    "qwen3-8b": {
+      "math": 187,
+      "code": 148,
+      "database": 194,
+      "total": 529
+    },
+    "claude-haiku-4-5": {
+      "math": 187,
+      "code": 148,
+      "database": 196,
+      "total": 531
+    }
+  }
+}

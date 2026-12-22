@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.sqlite binary
+figures/figure7/inputs/analysis_rows.csv -text whitespace=cr-at-eol

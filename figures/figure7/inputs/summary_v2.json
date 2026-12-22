@@ -1,0 +1,107 @@
+{
+  "experiment_id_prefix": "psi_v2",
+  "material_version": "v4_task_level",
+  "seed": 20260918,
+  "bootstrap_reps": 5000,
+  "domain": "database",
+  "n_sequences_paired": 121,
+  "n_target_turns_paired": 313,
+  "planned_target_turns": 313,
+  "accuracy_percent_by_condition": {
+    "A": 21.35,
+    "B": 46.97,
+    "C": 36.5,
+    "D": 75.07
+  },
+  "primary_contrast": {
+    "C_minus_B": {
+      "point": -10.47,
+      "ci95": [
+        -18.6,
+        -2.34
+      ]
+    }
+  },
+  "auxiliary_contrasts": {
+    "B_minus_A": {
+      "point": 25.62,
+      "ci95": [
+        19.56,
+        31.96
+      ]
+    },
+    "C_minus_A": {
+      "point": 15.15,
+      "ci95": [
+        9.78,
+        20.52
+      ]
+    },
+    "D_minus_A": {
+      "point": 53.72,
+      "ci95": [
+        46.28,
+        61.02
+      ]
+    },
+    "interaction_D_minus_B_minus_C_plus_A": {
+      "point": 12.95,
+      "ci95": [
+        5.51,
+        20.39
+      ]
+    },
+    "D_minus_B": {
+      "point": 28.1,
+      "ci95": [
+        20.94,
+        35.4
+      ]
+    },
+    "D_minus_C": {
+      "point": 38.57,
+      "ci95": [
+        31.13,
+        46.14
+      ]
+    }
+  },
+  "condition_accuracy_ci": {
+    "A": [
+      15.29,
+      27.82
+    ],
+    "B": [
+      39.39,
+      54.55
+    ],
+    "C": [
+      29.48,
+      43.25
+    ],
+    "D": [
+      68.73,
+      81.4
+    ]
+  },
+  "finish_reason_accounting": {
+    "A": {
+      "stop": 311,
+      "length": 2
+    },
+    "B": {
+      "stop": 307,
+      "length": 6
+    },
+    "C": {
+      "stop": 310,
+      "length": 3
+    },
+    "D": {
+      "stop": 308,
+      "length": 5
+    }
+  },
+  "bootstrap_weighting_check_pass": true,
+  "note": "percent points; CIs conditional on this single run; no equivalence claims; k-draw sequences counted k times"
+}

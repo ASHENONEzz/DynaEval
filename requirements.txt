@@ -1,0 +1,7 @@
+openai>=1.0.0
+httpx>=0.24.0
+sympy>=1.12
+tqdm>=4.66.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+sqlglot==30.18.0
